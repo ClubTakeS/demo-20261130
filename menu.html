@@ -247,6 +247,23 @@
   .menu-foot { padding: var(--s6) 0 var(--sec); }
   .back-nav { display: flex; flex-wrap: wrap; gap: 12px; margin-top: var(--s4); }
 
+  /* 予約導線 */
+  .reserve {
+    background: var(--white); border: 1px solid var(--line-soft); border-radius: var(--r-lg);
+    box-shadow: inset 0 3px 0 var(--shu), var(--shadow-soft);
+    padding: clamp(24px, 4.5vw, 40px); text-align: center; margin-top: var(--s4);
+  }
+  .reserve .en {
+    font-family: var(--sans); font-weight: 500; color: var(--shu); font-size: 11px; line-height: 1;
+    letter-spacing: .42em; display: block; margin-bottom: var(--s2);
+  }
+  .reserve h2 { font-size: clamp(22px, 3.4vw, 30px); letter-spacing: .08em; margin-bottom: 10px; }
+  .reserve p { color: var(--ink-soft); margin: 0 auto; max-width: 34em; }
+  .reserve-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: var(--s3); }
+  @media (max-width: 640px) {
+    .reserve-actions .btn { width: 100%; }
+  }
+
   /* ---------- responsive ---------- */
   @media (max-width: 900px) {
     .dish-grid { grid-template-columns: repeat(2, 1fr); }
@@ -432,6 +449,16 @@
   <div class="menu-foot">
     <div class="wrap">
       <p class="price-note reveal" style="margin-top:0">※価格は2026年1月時点のものです。価格は変更になる場合があります。</p>
+      <div class="reserve reveal">
+        <span class="en">RESERVATION</span>
+        <h2>ご予約</h2>
+        <p>ご予約は、電話またはInstagramのDMで受け付けています。営業時間・定休日は店舗情報でご確認ください。</p>
+        <div class="reserve-actions">
+          <a class="btn btn-fill" href="tel:0552073602">電話する 055-207-3602</a>
+          <a class="btn btn-line" href="https://ig.me/m/hirumeshi.banmeshi" target="_blank" rel="noopener">InstagramでDMする</a>
+          <a class="btn btn-line" href="info.html">店舗情報・ご予約について</a>
+        </div>
+      </div>
       <div class="back-nav reveal">
         <a class="btn btn-line" href="index.html">トップページへ戻る</a>
         <a class="btn btn-fill" href="tel:0552073602">電話する 055-207-3602</a>
