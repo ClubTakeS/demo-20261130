@@ -432,6 +432,69 @@ svg.ghost.in text{stroke-dashoffset:0}
  .hero .wrap{margin-top:-48px}
  .hero .hours{margin:28px 16px 0;justify-content:space-between}
 }
+/* 営業日カレンダー（版16） */
+.cal{margin-top:72px;border-top:2px solid var(--red);padding-top:40px}
+.calhead{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.calen{font-size:clamp(40px,5vw,72px);line-height:.9}
+.calbody{margin-top:32px}
+.calside{margin-top:8px}
+.calm h3{margin:0 0 14px;font-size:20px;font-weight:900;letter-spacing:.06em}
+.calm h3 .an{font-size:34px;font-weight:400;margin-right:6px;letter-spacing:0}
+.calm h3 .cy{font-size:18px;color:var(--mute);margin-right:10px}
+.calm table{width:100%;border-collapse:separate;border-spacing:4px;table-layout:fixed}
+.calm th{font-size:13px;font-weight:900;color:var(--mute);padding:0 0 6px}
+.calm th.sun{color:#ff8a80}.calm th.sat{color:#9fb6d6}
+.calm td{height:64px;vertical-align:top;background:#15120f;border:1px solid #2a241f;padding:6px 8px;position:relative}
+.calm td.emp{background:transparent;border-color:transparent}
+.calm td b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:22px;line-height:1}
+.calm td span{display:block;margin-top:6px;font-size:12px;font-weight:900;letter-spacing:.04em;color:var(--mute)}
+.calm td.off{background:rgba(227,38,27,.2);border-color:rgba(227,38,27,.55)}
+.calm td.off span{color:#ff9b92}
+.calm td.tmp{background:repeating-linear-gradient(135deg,rgba(227,38,27,.28) 0 6px,rgba(227,38,27,.12) 6px 12px);border-color:var(--red)}
+.calm td.tmp span{color:#ffb3ac}
+.calm td.past{opacity:.38}
+.calm td.today{outline:2px solid var(--ink);outline-offset:-2px}
+.calm td.today::after{content:"今日";position:absolute;right:6px;top:6px;font-size:11px;font-weight:900;background:var(--ink);color:var(--bg);padding:1px 5px}
+.callegend{display:flex;flex-wrap:wrap;gap:10px 28px;list-style:none;margin:24px 0 0;padding:0;font-size:14px;font-weight:700;color:var(--soft)}
+.callegend li{display:flex;align-items:center;gap:8px}
+.callegend i{width:18px;height:18px;flex:none;background:#15120f;border:1px solid #2a241f}
+.callegend .lg-off{background:rgba(227,38,27,.2);border-color:rgba(227,38,27,.55)}
+.callegend .lg-tmp{background:repeating-linear-gradient(135deg,rgba(227,38,27,.28) 0 4px,rgba(227,38,27,.12) 4px 8px);border-color:var(--red)}
+.callegend .lg-today{outline:2px solid var(--ink);outline-offset:-2px}
+.calnote{margin:14px 0 0;font-size:14px;color:var(--mute);font-weight:700;line-height:1.7}
+.calnojs{margin:0;font-weight:700}
+.calmonths{max-width:760px}
+@media (min-width:1101px){
+ .cal{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,700px);grid-template-rows:auto 1fr;column-gap:72px}
+ .calhead{grid-column:1;grid-row:1}
+ .calbody{display:contents}
+ .calmonths{grid-column:2;grid-row:1/3}
+ .calside{grid-column:1;grid-row:2;align-self:end;margin:0}
+ .callegend{flex-direction:column;gap:14px;font-size:15px}
+ .calnote{font-size:15px}
+}
+@media (max-width:640px){
+ .cal{margin-top:48px;padding-top:28px}
+ .calm table{border-spacing:3px}
+ .calm td{height:52px;padding:4px 5px}
+ .calm td b{font-size:18px}
+ .calm td span{font-size:10px;margin-top:4px;letter-spacing:0}
+ .calm td.today::after{font-size:9px;right:3px;top:3px;padding:0 3px}
+ .callegend{gap:8px 18px;font-size:13px}
+}
+/* 特設ページへの入口（版18） */
+.spb{padding-block:56px 0}
+.spcard{position:relative;display:flex;align-items:flex-end;min-height:clamp(200px,24vw,300px);overflow:hidden;border:1px solid var(--line);isolation:isolate}
+.spcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 62%;z-index:-2;transition:scale .6s cubic-bezier(.2,.7,.2,1)}
+.spcard::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,9,8,.92) 0%,rgba(10,9,8,.55) 45%,rgba(10,9,8,.1) 100%)}
+.spcard:hover img,.spcard:focus-visible img{scale:1.04}
+.sptx{display:flex;flex-direction:column;gap:6px;padding:clamp(20px,3vw,40px)}
+.spey{font-size:14px;letter-spacing:.28em;color:#e6b56a}
+.spt{font-size:clamp(30px,3.6vw,52px);line-height:1.15}
+.spd{font-size:15px;font-weight:700;color:var(--soft)}
+.spgo{position:absolute;right:clamp(20px,3vw,40px);bottom:clamp(20px,3vw,40px);width:56px;height:56px;display:grid;place-items:center;background:var(--red);color:#fff;font-size:22px;font-weight:900;transition:background .2s,color .2s}
+.spcard:hover .spgo,.spcard:focus-visible .spgo{background:#fff;color:var(--bg)}
+@media (max-width:640px){.spb{padding-block:36px 0}.spgo{width:44px;height:44px;font-size:18px}.sptx{padding-right:72px}}
 </style>
 </head>
 <body>
@@ -448,6 +511,7 @@ svg.ghost.in text{stroke-dashoffset:0}
    <a class="an" href="#menu">MENU</a>
    <a class="an" href="#concept">CONCEPT</a>
    <a class="an" href="#access">ACCESS</a>
+   <a class="an" href="newyear.html">SPECIAL</a>
    <a class="btn fill" href="#access">営業時間・アクセス</a>
   </nav>
   <button class="burger" id="burger" aria-label="メニューを開く" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
@@ -492,6 +556,17 @@ svg.ghost.in text{stroke-dashoffset:0}
 2026.12.01 | 休業 | （見本）年末年始の営業日など、臨時休業のお知らせをここに書きます
 2026.11.20 | お知らせ | （見本）その他のお知らせをここに書きます
 </script>
+<section class="wrap spb" aria-labelledby="spbh">
+ <a class="spcard" href="newyear.html">
+  <img src="img/newyear.webp" alt="" width="1600" height="900" loading="lazy" decoding="async">
+  <span class="sptx">
+   <span class="spey an">SPECIAL — NEW YEAR</span>
+   <span class="spt dg" id="spbh">年末年始の特設ページ</span>
+   <span class="spd">限定メニューと年末年始の営業日（見本）</span>
+  </span>
+  <span class="spgo" aria-hidden="true">→</span>
+ </a>
+</section>
 <section id="news" class="wrap" hidden>
  <div class="nhead"><div class="big an">NEWS</div><h2 class="nh">限定メニュー・営業のお知らせ</h2></div>
  <ul class="nlist" id="nlist"></ul>
@@ -580,6 +655,26 @@ svg.ghost.in text{stroke-dashoffset:0}
     <a class="btn dk" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%B1%B1%E6%A2%A8%E7%9C%8C%E7%94%B2%E6%96%90%E5%B8%82%E7%8E%89%E5%B7%9D254-2" target="_blank" rel="noopener">ここへ行く　→</a>
     <a class="btn" href="tel:0552676208">電話する</a>
    </div>
+  </div>
+ </div>
+ <div class="cal" id="calendar" aria-labelledby="calh">
+  <div class="calhead">
+   <div>
+    <div class="calen an" aria-hidden="true">CALENDAR</div>
+    <h2 class="h2" id="calh">営業日カレンダー</h2>
+   </div>
+  </div>
+  <div class="calbody">
+  <div class="calmonths" id="calmonths"><p class="calnojs">定休日は毎週火曜日です。</p></div>
+  <div class="calside">
+  <ul class="callegend">
+   <li><i class="lg-open" aria-hidden="true"></i>営業日　昼 11:00–14:00・夜 18:00–22:00</li>
+   <li><i class="lg-off" aria-hidden="true"></i>定休日（火曜）</li>
+   <li><i class="lg-tmp" aria-hidden="true"></i>臨時休業</li>
+   <li><i class="lg-today" aria-hidden="true"></i>今日</li>
+  </ul>
+  <p class="calnote">仕込みや研修のため、臨時休業する日があります。臨時休業の日は、このカレンダーに表示します。スープがなくなり次第終了します。</p>
+  </div>
   </div>
  </div>
  <div class="map">
@@ -786,6 +881,36 @@ svg.ghost.in text{stroke-dashoffset:0}
   c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.classList.add('tilt');c.style.setProperty('--ry',(x-.5)*10+'deg');c.style.setProperty('--rx',(.5-y)*8+'deg');c.style.setProperty('--gx',x*100+'%');c.style.setProperty('--gy',y*100+'%')});
   c.addEventListener('pointerleave',()=>{c.classList.remove('tilt');c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')});
  });
+})();
+</script>
+<script>
+/* 営業日カレンダー（今月のみ）: 店から連絡を受けたら、定休日の曜日・臨時休業・臨時営業をここに書き換える */
+(()=>{
+ const CAL={
+  closedWeekdays:[2],          // 0=日 … 2=火
+  extraClosed:{},              // 臨時休業 例: {'2026-12-31':'臨時休業'}
+  extraOpen:{},                // 定休日だが営業する日 例: {'2027-01-05':'営業'}
+  hours:'昼 11:00–14:00・夜 18:00–22:00'
+ };
+ const root=document.getElementById('calmonths');if(!root)return;
+ const W=['日','月','火','水','木','金','土'],pad=n=>String(n).padStart(2,'0');
+ const today=new Date();today.setHours(0,0,0,0);
+ const status=d=>{const k=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+  if(CAL.extraClosed[k])return['tmp',CAL.extraClosed[k]];
+  if(CAL.extraOpen[k])return['',CAL.extraOpen[k]];
+  if(CAL.closedWeekdays.includes(d.getDay()))return['off','定休'];
+  return['','営業']};
+ const month=(y,m)=>{const first=new Date(y,m,1),days=new Date(y,m+1,0).getDate();
+  let h='<div class="calm"><h3>'+(y!==today.getFullYear()?'<span class="cy an">'+y+'</span>':'<span class="sr">'+y+'年</span>')+'<span class="an">'+(m+1)+'</span>月</h3><table><caption class="sr">'+y+'年'+(m+1)+'月の営業日</caption><thead><tr>'+W.map((w,i)=>'<th scope="col"'+(i===0?' class="sun"':i===6?' class="sat"':'')+'>'+w+'</th>').join('')+'</tr></thead><tbody><tr>';
+  for(let i=0;i<first.getDay();i++)h+='<td class="emp" aria-hidden="true"></td>';
+  for(let d=1;d<=days;d++){const dt=new Date(y,m,d),[c,l]=status(dt),cls=[c];
+   if(dt<today)cls.push('past');const isT=+dt===+today;if(isT)cls.push('today');
+   const lab=(m+1)+'月'+d+'日 '+W[dt.getDay()]+'曜 '+(c?l:'営業 '+CAL.hours)+(isT?'（今日）':'');
+   h+='<td class="'+cls.join(' ').trim()+'"'+(isT?' aria-current="date"':'')+'><b aria-hidden="true">'+d+'</b><span aria-hidden="true">'+(c?l:'')+'</span><i class="sr">'+lab+'</i></td>';
+   if(dt.getDay()===6&&d<days)h+='</tr><tr>'}
+  const last=new Date(y,m,days).getDay();for(let i=last;i<6;i++)h+='<td class="emp" aria-hidden="true"></td>';
+  return h+'</tr></tbody></table></div>'};
+ root.innerHTML=month(today.getFullYear(),today.getMonth());
 })();
 </script>
 </body>

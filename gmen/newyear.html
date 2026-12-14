@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>年末年始の特設ページ（見本）｜熱人G麺</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="熱人G麺の年末年始の特設ページの見本です。メニュー・価格・期間はお店と相談して決めます。">
+<meta name="theme-color" content="#0a0908">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23e3261b'/%3E%3Ctext x='32' y='49' font-family='Anton,Impact,Arial Black,sans-serif' font-size='46' text-anchor='middle' fill='%23fff'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yuji+Syuku&family=Anton&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+/* 年末年始の特設ページ（見本）: 本体サイトと同じ色・書体。写真は社長から受領（2026-12-15） */
+:root{color-scheme:dark;--bg:#0a0908;--ink:#f2ede4;--mute:#b8ada0;--soft:#d8cfc2;--red:#e3261b;--red-tx:#ff5a4c;--line:#3a332c;--gold:#e6b56a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-weight:500;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a,button{touch-action:manipulation}
+img{display:block;max-width:100%}
+.wrap{max-width:1440px;margin:0 auto;padding-inline:clamp(16px,4.5vw,64px)}
+.dg{font-family:"Yuji Syuku","Zen Kaku Gothic New",serif;font-weight:400}
+.an{font-family:Anton,"Zen Kaku Gothic New",sans-serif;font-weight:400}
+.red{color:var(--red)}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-60px;z-index:60;background:var(--red);color:#fff;font-weight:900;padding:10px 16px}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 28px;font-weight:900;font-size:15px;border:2px solid var(--ink);white-space:nowrap;transition:background .2s,color .2s}
+.btn:hover,.btn:focus-visible{background:var(--ink);color:var(--bg)}
+.btn.fill{background:var(--red);border-color:var(--red);color:#fff}
+.btn.fill:hover,.btn.fill:focus-visible{background:#fff;border-color:#fff;color:var(--bg)}
+
+/* ヘッダー */
+header{position:fixed;inset:0 0 auto;z-index:30;transition:background .3s}
+header.solid{background:rgba(10,9,8,.94);backdrop-filter:blur(6px)}
+.hd{display:flex;align-items:center;gap:28px;height:80px}
+.logo b{font-size:30px;line-height:1}
+.hd nav{margin-left:auto;display:flex;align-items:center;gap:28px}
+.hd nav a.an{font-size:15px;letter-spacing:.14em}
+.hd nav a.an:hover{color:var(--red)}
+
+/* 見本の印 */
+.sample{position:fixed;left:16px;bottom:16px;z-index:40;background:var(--ink);color:var(--bg);font-size:13px;font-weight:900;padding:6px 12px;box-shadow:0 6px 20px rgba(0,0,0,.5)}
+
+/* ヒーロー */
+.nyhero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.nyhero .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 60%;z-index:-2}
+.nyhero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,9,8,.9) 0%,rgba(10,9,8,.6) 34%,rgba(10,9,8,0) 62%),linear-gradient(0deg,var(--bg) 0%,rgba(10,9,8,.55) 24%,rgba(10,9,8,0) 48%)}
+.snow{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.nyhero .wrap{width:100%;padding-block:140px 72px}
+.ey{margin:0;font-size:16px;letter-spacing:.3em;color:var(--gold)}
+.nyhero h1{margin:18px 0 14px;font-size:clamp(56px,8.4vw,128px);line-height:1.02;text-shadow:0 6px 30px rgba(0,0,0,.75)}
+.nyhero h1 span{display:block;white-space:nowrap}
+.lead{margin:0;max-width:30em;font-size:clamp(16px,1.4vw,19px);font-weight:700;text-shadow:0 2px 12px rgba(0,0,0,.8)}
+.cd{display:inline-flex;align-items:flex-end;gap:18px;margin-top:36px;padding:18px 24px;border:1px solid rgba(230,181,106,.55);background:rgba(10,9,8,.55);backdrop-filter:blur(4px)}
+.cd small{display:block;font-size:13px;font-weight:900;color:var(--gold);letter-spacing:.12em}
+.cd .num{font-size:clamp(40px,4.6vw,64px);line-height:1}
+.cd .u{font-size:15px;font-weight:900;margin:0 10px 0 4px}
+.cd .t{font-size:clamp(26px,2.6vw,36px);line-height:1;color:var(--soft)}
+
+/* 共通の見出し */
+section.blk{padding-block:clamp(72px,10vw,120px)}
+.big{font-size:clamp(52px,7vw,104px);line-height:.9}
+.h2{margin:14px 0 0;font-size:clamp(20px,1.9vw,26px);font-weight:900}
+.tag{display:inline-block;margin-left:10px;padding:2px 8px;font-size:12px;font-weight:900;vertical-align:middle;background:var(--ink);color:var(--bg)}
+
+/* 限定メニュー */
+.lim{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center;margin-top:48px}
+.lim figure{margin:0;position:relative;border:1px solid var(--line)}
+.lim figure img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:68% 72%}
+.lim figure figcaption{position:absolute;left:0;bottom:0;background:var(--red);color:#fff;font-weight:900;font-size:14px;padding:6px 14px}
+.lim h3{margin:0;font-size:clamp(30px,3.4vw,48px);line-height:1.25}
+.lim .ds{margin:18px 0 0;font-size:16px;color:var(--soft)}
+.lim dl{margin:28px 0 0;display:grid;grid-template-columns:110px minmax(0,1fr);border-bottom:1px solid var(--line);font-size:16px}
+.lim dt,.lim dd{margin:0;padding:14px 0;border-top:1px solid var(--line)}
+.lim dt{color:var(--red-tx);font-weight:900}
+.chk{color:var(--mute)}
+
+/* 年末年始の営業 */
+.days{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:6px}
+.days li{background:#15120f;border:1px solid #2a241f;padding:14px 10px 12px;display:flex;flex-direction:column;gap:6px;min-height:118px}
+.days .md{font-family:Anton,sans-serif;font-size:26px;line-height:1}
+.days .wd{font-size:13px;font-weight:900;color:var(--mute)}
+.days .st{margin-top:auto;font-size:13px;font-weight:900;color:var(--mute)}
+.days li.off{background:rgba(227,38,27,.2);border-color:rgba(227,38,27,.55)}
+.days li.off .st{color:#ff9b92}
+.days li.ny{border-color:rgba(230,181,106,.6)}
+.days li.ny .md{color:var(--gold)}
+.note{margin:18px 0 0;font-size:14px;color:var(--mute);font-weight:700}
+
+/* このページについて */
+.about{border:2px solid var(--red);background:#161310;padding:clamp(28px,4vw,56px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center}
+.about h2{margin:0;font-size:clamp(22px,2.2vw,30px);font-weight:900}
+.about p{margin:12px 0 0;font-size:15px;font-weight:700;color:var(--soft)}
+.about .btns{display:flex;flex-wrap:wrap;gap:12px}
+
+footer{border-top:1px solid var(--line);padding-block:40px 96px;font-size:13px;color:var(--mute)}
+footer .dg{font-size:26px;color:var(--ink);margin-right:16px}
+
+/* 出てくる動き */
+.js .rv{opacity:0;translate:0 40px;transition:opacity .9s cubic-bezier(.2,.7,.2,1),translate .9s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;translate:none}
+.js .nyhero .ph{animation:kb 2.4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes kb{from{scale:1.08;opacity:.4}to{scale:1;opacity:1}}
+
+@media (max-width:900px){
+ .lim{grid-template-columns:1fr}
+ .days{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .about{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+ .hd{height:68px;gap:14px}
+ .logo b{font-size:24px}
+ .hd nav{gap:10px}
+ .hd nav a.an{display:none}
+ .hd nav .btn{min-height:44px;padding:8px 14px;font-size:13px}
+ .nyhero{min-height:0;flex-direction:column;align-items:stretch}
+ .nyhero .ph{position:relative;inset:auto;height:auto;aspect-ratio:4/5;object-position:72% 70%;-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent);mask-image:linear-gradient(180deg,#000 70%,transparent)}
+ .nyhero::before{background:linear-gradient(180deg,rgba(10,9,8,.55) 0,rgba(10,9,8,0) 140px)}
+ .snow{height:80vw}
+ .nyhero .wrap{padding-block:0 56px;margin-top:-72px;position:relative}
+ .ey{font-size:12px;letter-spacing:.2em}
+ .nyhero h1{font-size:clamp(46px,14vw,64px)}
+ .lead{font-size:15px}
+ .cd{display:flex;gap:10px;padding:14px 16px;margin-top:24px}
+ .cd .u{margin:0 6px 0 2px}
+ .lim dl{grid-template-columns:1fr;font-size:15px}
+ .lim dt{padding:12px 0 0;font-size:13px}
+ .lim dd{border-top:0;padding:2px 0 12px}
+ .days li{min-height:96px;padding:10px 8px}
+ .days .md{font-size:22px}
+ .about .btns{display:grid;grid-template-columns:1fr 1fr}
+ .about .btn{padding:12px 8px}
+ .sample{position:absolute;left:auto;right:12px;bottom:auto;top:76px;font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .snow{display:none}
+ .js .rv{opacity:1;translate:none;transition:none}
+ .js .nyhero .ph{animation:none}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header id="hd">
+ <div class="wrap hd">
+  <a class="logo" href="index.html" aria-label="熱人G麺 トップページへ"><b class="dg">熱人<span class="red">G</span>麺</b></a>
+  <nav aria-label="特設ページのメニュー">
+   <a class="an" href="#limited">LIMITED</a>
+   <a class="an" href="#schedule">SCHEDULE</a>
+   <a class="btn fill" href="index.html#access">営業時間・アクセス</a>
+  </nav>
+ </div>
+</header>
+
+<p class="sample">見本ページ（内容は仮です）</p>
+
+<main id="main">
+<section class="nyhero" aria-labelledby="nyh">
+ <img class="ph" src="img/newyear.webp" alt="海老天・青ねぎ・かまぼこ・青菜をのせた、湯気の立つ一杯（イメージ）" width="1600" height="900" fetchpriority="high">
+ <canvas class="snow" id="snow" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <p class="ey an">SPECIAL — NEW YEAR 2026–2027</p>
+  <h1 class="dg" id="nyh"><span>年越しの、</span><span>一杯。</span></h1>
+  <p class="lead">年末年始だけの特別メニューと、年末年始の営業日をこのページでお知らせします。</p>
+  <div class="cd" id="cd" role="timer" aria-live="off" hidden>
+   <div><small id="cdlabel">2027年まで</small><span class="num an" id="cdd">--</span><span class="u">日</span><span class="t an" id="cdt">--:--:--</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="blk wrap" id="limited" aria-labelledby="limh">
+ <div class="big an rv" aria-hidden="true">LIMITED</div>
+ <h2 class="h2 rv" id="limh">年末年始の限定メニュー<span class="tag">見本</span></h2>
+ <div class="lim">
+  <figure class="rv">
+   <img src="img/newyear.webp" alt="" width="1600" height="900" loading="lazy" decoding="async">
+   <figcaption>写真はイメージです</figcaption>
+  </figure>
+  <div class="rv">
+   <h3 class="dg">年越し 海老天の一杯</h3>
+   <p class="ds">海老天・青ねぎ・かまぼこ・青菜をのせた一杯の見本です。名前・具・味は、お店と相談して決めます。</p>
+   <dl>
+    <dt>価格</dt><dd class="chk">確認中</dd>
+    <dt>提供期間</dt><dd class="chk">確認中（お店と相談して決めます）</dd>
+    <dt>数量</dt><dd class="chk">確認中</dd>
+   </dl>
+  </div>
+ </div>
+</section>
+
+<section class="blk wrap" id="schedule" aria-labelledby="schh">
+ <div class="big an rv" aria-hidden="true">SCHEDULE</div>
+ <h2 class="h2 rv" id="schh">年末年始の営業</h2>
+ <ul class="days rv" id="days"></ul>
+ <p class="note rv">火曜日はいつもの定休日です。年末年始の営業時間と休みは確認中で、決まったらここに表示します。</p>
+</section>
+
+<section class="blk wrap" aria-labelledby="abh">
+ <div class="about rv">
+  <div>
+   <h2 id="abh">このページについて</h2>
+   <p>年末年始の特別メニューや営業日をお知らせする、特設ページの見本です。メニュー・価格・期間・写真は、お店と相談して決めます。ご来店の前に、お電話で営業をご確認ください。</p>
+  </div>
+  <div class="btns">
+   <a class="btn fill" href="tel:0552676208">電話する</a>
+   <a class="btn" href="index.html">トップへ戻る</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap"><span class="dg">熱人<span class="red">G</span>麺</span>山梨県甲斐市玉川254-2 ／ 055-267-6208　このページは制作案（見本）です。制作案：Take Web Studio</div>
+</footer>
+
+<script>
+(()=>{
+ const $=s=>document.querySelector(s),rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ /* ヘッダー: スクロールしたら背景を付ける */
+ const hd=$('#hd'),onS=()=>hd.classList.toggle('solid',scrollY>40);addEventListener('scroll',onS,{passive:true});onS();
+
+ /* 年末年始の営業（日付と曜日は自動。状態は店の連絡を受けて AI が書き換える） */
+ const DAYS={from:'2026-12-28',to:'2027-01-05',status:{}}; // 例: status:{'2026-12-31':'昼のみ','2027-01-01':'休み'}
+ const W=['日','月','火','水','木','金','土'],ul=$('#days');
+ if(ul){let h='';const [y,m,d]=DAYS.from.split('-').map(Number),[y2,m2,d2]=DAYS.to.split('-').map(Number);
+  for(let t=new Date(y,m-1,d),end=new Date(y2,m2-1,d2);t<=end;t.setDate(t.getDate()+1)){
+   const k=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
+   const off=t.getDay()===2,ny=t.getMonth()===0&&t.getDate()===1,st=DAYS.status[k]||(off?'定休日':'確認中');
+   h+='<li class="'+(off?'off':'')+(ny?' ny':'')+'"><span class="md">'+(t.getMonth()+1)+'/'+t.getDate()+'</span><span class="wd">'+W[t.getDay()]+'曜</span><span class="st">'+st+'</span></li>'}
+  ul.innerHTML=h}
+
+ /* 2027年までのカウントダウン */
+ const cd=$('#cd'),cdd=$('#cdd'),cdt=$('#cdt'),lab=$('#cdlabel'),goal=new Date(2027,0,1);
+ if(cd){cd.hidden=false;const p=n=>String(n).padStart(2,'0');
+  const tick=()=>{const ms=goal-Date.now();
+   if(ms<=0){lab.textContent='2027年';cdd.textContent='';cdd.nextElementSibling.textContent='';cdt.textContent='あけましておめでとうございます';cdt.classList.remove('an');cdt.classList.add('dg');return false}
+   const s=Math.floor(ms/1000);cdd.textContent=Math.floor(s/86400);cdt.textContent=p(Math.floor(s%86400/3600))+':'+p(Math.floor(s%3600/60))+':'+p(s%60);return true};
+  if(tick())setInterval(tick,1000)}
+
+ /* スクロールで現れる */
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -10% 0px'});
+ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+ /* 雪（ゆっくり、少なめ） */
+ const cv=$('#snow');
+ if(cv&&cv.getContext&&!rm){const ctx=cv.getContext('2d'),dpr=Math.min(devicePixelRatio||1,1.5);let W2=0,H2=0,fl=[],run=true;
+  const size=()=>{W2=cv.clientWidth;H2=cv.clientHeight;cv.width=W2*dpr;cv.height=H2*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)};
+  const mk=()=>({x:Math.random()*W2,y:Math.random()*H2,r:.6+Math.random()*1.8,vy:.25+Math.random()*.6,ph:Math.random()*6.28,a:.25+Math.random()*.45});
+  size();addEventListener('resize',size);for(let i=0;i<70;i++)fl.push(mk());
+  const loop=()=>{if(!run)return;ctx.clearRect(0,0,W2,H2);
+   for(const f of fl){f.y+=f.vy;f.ph+=.01;f.x+=Math.sin(f.ph)*.3;if(f.y>H2+4){f.y=-4;f.x=Math.random()*W2}
+    ctx.globalAlpha=f.a;ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,6.283);ctx.fill()}
+   requestAnimationFrame(loop)};
+  new IntersectionObserver(([e])=>{const v=e.isIntersecting;if(v&&!run){run=true;loop()}run=v}).observe(cv);loop()}
+})();
+</script>
+</body>
+</html>
